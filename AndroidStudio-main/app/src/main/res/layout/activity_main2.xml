@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp"
+    tools:context=".MainActivity2">
+
+    <ImageView
+        android:id="@+id/casa1"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="50dp"
+        android:src="@mipmap/casa1"
+        android:scaleType="centerCrop"
+        android:background="#E0E0E0"
+        android:padding="4dp" />
+
+    <LinearLayout
+        android:id="@+id/bottomImagesLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/escuela1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@mipmap/escuela1"
+            android:scaleType="centerCrop"
+            android:background="#E3F2FD"
+            android:padding="2dp" />
+        <ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@mipmap/escuela2"
+            android:scaleType="centerCrop"
+            android:background="#E8F5E8"
+            android:padding="2dp" />
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="10dp"
+            android:src="@mipmap/escuela3"
+            android:scaleType="centerCrop"
+            android:background="#FFF3E0"
+            android:padding="2dp" />
+    </LinearLayout>
+
+</LinearLayout>
